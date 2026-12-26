@@ -1,6 +1,6 @@
 # Automated Mental Health Intake & Screening Agent (Pure NLP)
 
-Agen percakapan otomatis berbahasa Indonesia untuk *intake* awal dan skrining emosional kesehatan mental yang dibangun sepenuhnya menggunakan pendekatan **Pure NLP**—**tanpa menggunakan API LLM eksternal**. Aplikasi ini membantu mendengarkan keluhan pengguna secara empatik, memberikan materi psikoedukasi yang relevan, serta menyusun catatan *intake* secara otomatis di latar belakang.
+Agen percakapan otomatis berbahasa Indonesia untuk *intake* awal dan skrining emosional kesehatan mental yang dibangun sepenuhnya menggunakan pendekatan **Pure NLP**,**tanpa menggunakan API LLM eksternal**. Aplikasi ini membantu mendengarkan keluhan pengguna secara empatik, memberikan materi psikoedukasi yang relevan, serta menyusun catatan *intake* secara otomatis di latar belakang.
 
 > **Disclaimer Non-Diagnostik:** Aplikasi ini **bukan** alat diagnosis medis atau psikologis dan tidak menggantikan peran psikolog, psikiater, maupun tenaga profesional kesehatan mental. Jika Anda atau orang terdekat sedang berada dalam kondisi krisis atau darurat, segera hubungi layanan darurat atau profesional kesehatan mental terdekat.
 
