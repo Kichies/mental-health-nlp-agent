@@ -1,0 +1,229 @@
+[
+  {
+    "id": "KB-01",
+    "title": "Teknik Pernapasan Kotak (Box Breathing 4-4-4-4)",
+    "target_emotions": ["fear", "anger", "general"],
+    "topics": ["tidur_fisik", "akademik", "pekerjaan", "general"],
+    "keywords": "napas, sesak, panik, cemas, deg-degan, jantung berdebar, relaksasi, box breathing, tegang, gugup",
+    "summary": "Teknik pernapasan terstruktur dengan pola 4 detik tarik, 4 detik tahan, 4 detik hembus, dan 4 detik jeda untuk membantu menenangkan sistem saraf saat cemas, panik, atau emosi memuncak.",
+    "steps": [
+      "Duduk dalam posisi nyaman dengan punggung tegak dan bahu rileks.",
+      "Tarik napas perlahan melalui hidung selama 4 hitungan.",
+      "Tahan napas dengan lembut selama 4 hitungan.",
+      "Hembuskan napas perlahan melalui mulut selama 4 hitungan.",
+      "Jeda tanpa menarik napas selama 4 hitungan, lalu ulangi siklus ini sebanyak 4 hingga 6 kali."
+    ],
+    "source": "Panduan Manajemen Stres WHO & Edukasi Psikologi Umum"
+  },
+  {
+    "id": "KB-02",
+    "title": "Teknik Grounding Sensorik 5-4-3-2-1",
+    "target_emotions": ["fear"],
+    "topics": ["akademik", "pekerjaan", "general"],
+    "keywords": "grounding, panik, cemas berlebihan, overthinking, gelisah, pikiran melayang, takut, khawatir, serangan panik",
+    "summary": "Latihan kesadaran panca indra untuk membawa fokus pikiran kembali ke masa kini ketika pikiran terasa penuh kekhawatiran atau kecemasan mendadak.",
+    "steps": [
+      "Sebutkan 5 benda yang dapat kamu LIHAT di sekitarmu saat ini.",
+      "Rasakan 4 benda yang dapat kamu SENTUH (misalnya meja, pakaian, atau lantai di bawah kakimu).",
+      "Dengarkan 3 suara yang dapat kamu DENGAR di lingkungan sekitar.",
+      "Kenali 2 aroma yang dapat kamu CIUM (atau bayangkan dua aroma yang menenangkan).",
+      "Perhatikan 1 rasa yang ada di mulutmu atau teguk segelas air putih secara perlahan."
+    ],
+    "source": "Edukasi Psikologi Klinis Umum (Teknik Grounding Kecemasan)"
+  },
+  {
+    "id": "KB-03",
+    "title": "Aktivasi Perilaku (Behavioral Activation) untuk Suasana Hati Rendah",
+    "target_emotions": ["sadness"],
+    "topics": ["akademik", "pekerjaan", "general"],
+    "keywords": "sedih, malas, tidak bertenaga, hampa, murung, kehilangan minat, lelah mental, menunda, terpuruk, lesu",
+    "summary": "Pendekatan langkah kecil bertahap untuk memutus siklus kelelahan emosional dan penarikan diri dengan melakukan satu aktivitas ringan yang bermakna tanpa menunggu motivasi muncul terlebih dahulu.",
+    "steps": [
+      "Pilih satu aktivitas sangat kecil yang realistis hari ini (misalnya mandi air hangat, merapikan tempat tidur, atau jalan kaki 5-10 menit).",
+      "Jadwalkan waktu spesifik untuk melakukannya dan fokus hanya pada memulai, bukan pada kesempurnaan.",
+      "Catat suasana hatimu sebelum dan sesudah melakukan aktivitas tersebut dalam skala 1-10.",
+      "Berikan apresiasi kecil pada diri sendiri setiap kali berhasil menyelesaikan satu langkah."
+    ],
+    "source": "Panduan Self-Help WHO (Doing What Matters in Times of Stress) & CBT Dasar"
+  },
+  {
+    "id": "KB-04",
+    "title": "Restrukturisasi Kognitif Ringan (Cognitive Reframing)",
+    "target_emotions": ["fear", "sadness", "anger"],
+    "topics": ["akademik", "pekerjaan", "hubungan", "general"],
+    "keywords": "pikiran negatif, overthinking, menyalahkan diri, pesimis, takut gagal, perspektif, reframing, pola pikir, stres",
+    "summary": "Latihan mengenali pikiran otomatis yang terlalu keras atau katastropik, lalu mengujinya dengan bukti objektif agar sudut pandang menjadi lebih seimbang.",
+    "steps": [
+      "Tuliskan satu pikiran negatif yang paling mengganggu saat ini secara jujur.",
+      "Tanyakan pada diri sendiri: 'Fakta objektif apa yang mendukung pikiran ini, dan fakta apa yang membantahnya?'",
+      "Bayangkan jika sahabatmu mengalami hal yang sama—kalimat realistis dan suportif apa yang akan kamu katakan kepadanya?",
+      "Rumuskan ulang pikiran tersebut menjadi kalimat yang lebih berimbang dan membantu."
+    ],
+    "source": "Edukasi Psikologi Kognitif-Perilaku (CBT) Umum"
+  },
+  {
+    "id": "KB-05",
+    "title": "Teknik Pendinginan Emosi Marah (Anger Cool-Down & Time-Out)",
+    "target_emotions": ["anger"],
+    "topics": ["hubungan", "keluarga", "pekerjaan", "general"],
+    "keywords": "marah, kesal, emosi, meledak, tersinggung, jengkel, frustrasi, benci, muak, konflik, time-out",
+    "summary": "Strategi jeda terencana untuk menurunkan aktivasi fisiologis saat amarah memuncak sehingga keputusan dan ucapan tetap terkendali.",
+    "steps": [
+      "Kenali tanda awal amarah di tubuh (rahang mengeras, napas cepat, dada panas, atau tangan mengepal).",
+      "Ambil jeda (time-out) minimal 10-15 menit dari situasi atau percakapan yang memicu emosi, sampaikan dengan singkat bahwa kamu butuh waktu menenangkan diri.",
+      "Lakukan pendinginan fisik: cuci muka dengan air dingin, minum air putih, atau berjalan santai.",
+      "Setelah detak jantung lebih tenang, tuliskan apa sebenarnya kebutuhan atau batasanmu yang terganggu sebelum merespons kembali."
+    ],
+    "source": "Edukasi Regulasi Emosi & Manajemen Amarah Umum"
+  },
+  {
+    "id": "KB-06",
+    "title": "Menulis Ekspresif / Journaling Emosi",
+    "target_emotions": ["sadness", "anger", "fear", "general"],
+    "topics": ["hubungan", "akademik", "keluarga", "general"],
+    "keywords": "menulis, jurnal, curhat, meluapkan perasaan, pikiran penuh, bingung, beban pikiran, refleksi, emosi",
+    "summary": "Menuangkan isi pikiran dan perasaan ke dalam tulisan bebas selama 10-15 menit untuk mengurangi beban kognitif dan membantu mengenali pola pemicu emosi.",
+    "steps": [
+      "Siapkan kertas atau catatan pribadi di tempat yang tenang tanpa gangguan.",
+      "Tulis apa yang kamu rasakan, apa yang memicunya, dan bagaimana reaksi tubuhmu selama 10 menit tanpa memikirkan tata bahasa.",
+      "Tandai satu hal yang berada dalam kendalimu dan satu hal yang di luar kendalimu.",
+      "Tutup sesi menulis dengan satu langkah kecil yang bisa kamu lakukan untuk merawat diri hari ini."
+    ],
+    "source": "Edukasi Psikologi Umum & Kemenkes RI (Tips Kelola Stres)"
+  },
+  {
+    "id": "KB-07",
+    "title": "Higiene Tidur (Sleep Hygiene) untuk Kestabilan Emosi",
+    "target_emotions": ["fear", "sadness", "general"],
+    "topics": ["tidur_fisik"],
+    "keywords": "tidur, insomnia, susah tidur, begadang, lelah, ngantuk, mimpi buruk, istirahat, kualitas tidur",
+    "summary": "Kebiasaan rutin sebelum tidur yang membantu memperbaiki kualitas istirahat, karena kurang tidur sangat memengaruhi regulasi emosi dan tingkat kecemasan.",
+    "steps": [
+      "Usahakan tidur dan bangun pada jam yang konsisten setiap hari, termasuk akhir pekan.",
+      "Kurangi paparan layar gawai (HP/laptop) 30-60 menit sebelum tidur dan redupkan cahaya kamar.",
+      "Hindari kafein (kopi, teh pekat, minuman energi) minimal 6 jam sebelum waktu tidur.",
+      "Jika pikiran masih ramai saat berbaring lebih dari 20 menit, bangun sebentar untuk melakukan aktivitas tenang (seperti membaca buku ringan) hingga rasa kantuk datang kembali."
+    ],
+    "source": "Kemenkes RI & Panduan Kesehatan Tidur Umum"
+  },
+  {
+    "id": "KB-08",
+    "title": "Menetapkan Batasan Sehat (Healthy Boundaries)",
+    "target_emotions": ["anger", "fear", "general"],
+    "topics": ["hubungan", "keluarga", "pekerjaan"],
+    "keywords": "batasan, boundaries, menolak, tidak enakan, dimanfaatkan, konflik, relasi, lelah sosial, burnout, kerjaan, pacar, pasangan, cuek, dianggurin, ngabarin, balas chat, komunikasi, hubungan, lelah emosional",
+    "summary": "Keterampilan mengomunikasikan batas kemampuan emosional dan waktu secara tegas namun tetap menghormati orang lain guna mencegah kelelahan dan rasa kesal yang menumpuk.",
+    "steps": [
+      "Identifikasi situasi atau permintaan yang paling sering membuatmu merasa terkuras atau kesal.",
+      "Gunakan kalimat 'Saya' (I-statement), misalnya: 'Saya perlu waktu istirahat malam ini, jadi saya baru bisa membahasnya besok pagi.'",
+      "Sampaikan batasan dengan singkat, jelas, dan tenang tanpa merasa wajib memberikan alasan yang panjang.",
+      "Latih secara bertahap mulai dari hal kecil dan terima bahwa ketidaknyamanan awal saat berkata 'tidak' adalah hal yang wajar."
+    ],
+    "source": "Edukasi Psikologi Interpersonal & Manajemen Burnout"
+  },
+  {
+    "id": "KB-09",
+    "title": "Welas Asih pada Diri Sendiri (Self-Compassion)",
+    "target_emotions": ["sadness", "fear"],
+    "topics": ["akademik", "pekerjaan", "hubungan", "general"],
+    "keywords": "menyalahkan diri, merasa gagal, tidak berguna, minder, kecewa, self-compassion, berharga, perfeksionis, sedih",
+    "summary": "Memperlakukan diri sendiri dengan kehangatan dan pengertian saat mengalami kegagalan atau masa sulit, alih-alih mengkritik diri secara berlebihan.",
+    "steps": [
+      "Akui rasa sakit atau kesulitan yang sedang dialami secara jujur: 'Saat ini memang sedang berat bagi saya.'",
+      "Ingat bahwa mengalami kesulitan dan ketidaksempurnaan adalah bagian wajar dari pengalaman manusia.",
+      "Letakkan tangan di dada atau bahu, tarik napas pelan, dan ucapkan kalimat penguat yang lembut untuk diri sendiri.",
+      "Ganti kritik keras terhadap diri dengan pertanyaan konstruktif: 'Apa yang paling saya butuhkan saat ini agar merasa sedikit lebih baik?'"
+    ],
+    "source": "Edukasi Psikologi Positif & Self-Compassion Umum"
+  },
+  {
+    "id": "KB-10",
+    "title": "Kapan Harus Berkonsultasi ke Psikolog atau Puskesmas",
+    "target_emotions": ["fear", "sadness", "anger", "general"],
+    "topics": ["general"],
+    "keywords": "psikolog, psikiater, puskesmas, konsultasi, profesional, parah, lama, mengganggu aktivitas, butuh bantuan",
+    "summary": "Panduan mengenali tanda-tanda kapan keluhan emosional sebaiknya ditangani langsung oleh tenaga kesehatan jiwa profesional.",
+    "steps": [
+      "Pertimbangkan konsultasi profesional jika perasaan sedih, cemas, atau mudah marah menetap lebih dari 2 minggu berturut-turut.",
+      "Segera cari bantuan jika keluhan mulai mengganggu tidur, pola makan, performa kuliah/kerja, atau hubungan sosial secara signifikan.",
+      "Kamu dapat memulai dari layanan Psikolog Klinis di Puskesmas terdekat (banyak yang terjangkau atau ditanggung BPJS Kesehatan sesuai ketentuan) atau klinik psikologi.",
+      "Bawa catatan singkat atau Ringkasan Intake awal ini untuk memudahkanmu menceritakan kronologi keluhan saat konsultasi."
+    ],
+    "source": "Kementerian Kesehatan RI (Kemenkes RI) & Pedoman Kesehatan Jiwa Masyarakat"
+  },
+  {
+    "id": "KB-11",
+    "title": "Informasi Layanan Konseling & Kesehatan Jiwa Resmi di Indonesia",
+    "target_emotions": ["fear", "sadness", "anger", "general"],
+    "topics": ["general"],
+    "keywords": "layanan konseling, hotline, kemenkes, healing119, puskesmas, bpjs, psikolog gratis, bantuan mental, indonesia",
+    "summary": "Daftar kanal akses layanan dukungan psikologis dan kesehatan jiwa resmi yang dapat dihubungi masyarakat di Indonesia.",
+    "steps": [
+      "Layanan Darurat Medis & Krisis: Hubungi 119 atau 112, atau datangi IGD rumah sakit terdekat jika dalam kondisi darurat.",
+      "Layanan Kesehatan Jiwa Kemenkes RI: Akses informasi layanan konseling melalui kanal resmi Kementerian Kesehatan RI (healing119.id) atau fasilitas kesehatan tingkat pertama.",
+      "Puskesmas dengan Layanan Psikolog Klinis: Cek Puskesmas di wilayahmu untuk konsultasi kesehatan jiwa dengan biaya terjangkau/BPJS.",
+      "Layanan Konseling Kampus / Komunitas: Mahasiswa dapat memanfaatkan unit konseling kampus, atau mencari psikolog berlisensi melalui direktori HIMPSI (Himpunan Psikologi Indonesia)."
+    ],
+    "source": "Kementerian Kesehatan RI (Kemenkes RI) & HIMPSI"
+  },
+  {
+    "id": "KB-12",
+    "title": "Relaksasi Otot Progresif (Progressive Muscle Relaxation)",
+    "target_emotions": ["fear", "anger"],
+    "topics": ["tidur_fisik", "pekerjaan", "akademik"],
+    "keywords": "tegang, kaku, pundak pegal, sakit kepala, stres fisik, relaksasi otot, cemas, marah, gelisah",
+    "summary": "Teknik menegangkan lalu melemaskan kelompok otot secara bergantian untuk melepaskan ketegangan fisik akibat stres, kecemasan, atau kemarahan.",
+    "steps": [
+      "Duduk atau berbaring di tempat tenang dan tarik napas dalam sebanyak dua kali.",
+      "Kepalkan kedua tangan kuat-kuat selama 5 detik sambil merasakan ketegangannya, lalu lepaskan sepenuhnya selama 10 detik sambil menghembuskan napas.",
+      "Angkat kedua bahu mendekati telinga selama 5 detik, lalu turunkan perlahan dan rasakan rasa rileksnya.",
+      "Lanjutkan secara bertahap pada otot wajah, perut, dan kaki sambil menjaga ritme napas tetap lambat."
+    ],
+    "source": "Panduan Manajemen Stres WHO & Psikoedukasi Klinis"
+  },
+  {
+    "id": "KB-13",
+    "title": "Mengelola Overthinking dengan Teknik 'Worry Time'",
+    "target_emotions": ["fear", "sadness"],
+    "topics": ["akademik", "pekerjaan", "general"],
+    "keywords": "overthinking, mikir terus, khawatir, cemas masa depan, susah fokus, pikiran berulang, worry time, bingung",
+    "summary": "Menjadwalkan waktu khusus selama 15 menit sehari untuk menampung kekhawatiran agar pikiran cemas tidak terus-menerus menyela aktivitas sepanjang hari.",
+    "steps": [
+      "Tentukan satu jadwal 'Worry Time' tetap setiap hari selama 15 menit (hindari tepat sebelum tidur).",
+      "Setiap kali pikiran cemas muncul di luar jadwal, catat singkat di kertas/HP lalu katakan pada diri sendiri: 'Saya akan memikirkannya nanti saat Worry Time.'",
+      "Saat jadwal tiba, tinjau daftar tersebut dan pisahkan mana masalah yang bisa dicarikan solusi konkret dan mana yang perlu dilepaskan.",
+      "Ketika waktu 15 menit habis, tutup catatan dan beralihlah ke aktivitas fisik ringan atau hobi."
+    ],
+    "source": "Edukasi Psikologi Kognitif (CBT) untuk Kecemasan"
+  },
+  {
+    "id": "KB-14",
+    "title": "Menjaga Kesejahteraan Mental & Latihan Syukur (Gratitude)",
+    "target_emotions": ["positive", "general"],
+    "topics": ["general"],
+    "keywords": "senang, bahagia, bersyukur, stabil, tenang, semangat, positif, jaga mental, self-care, gratitude",
+    "summary": "Kebiasaan sederhana untuk memperkuat ketahanan mental (resiliensi) dan mempertahankan suasana hati positif dalam keseharian.",
+    "steps": [
+      "Tuliskan 3 hal sederhana yang berjalan baik atau kamu syukuri hari ini sebelum beristirahat.",
+      "Pertahankan rutinitas dasar yang mendukung mood: tidur cukup, aktivitas fisik ringan 20-30 menit, dan hidrasi yang baik.",
+      "Luangkan waktu secara sadar untuk hobi atau interaksi hangat dengan orang-orang yang kamu percaya.",
+      "Lakukan check-in emosi singkat setiap minggu untuk mengenali sejak dini jika beban stres mulai meningkat."
+    ],
+    "source": "WHO Mental Health Promotion & Psikologi Positif"
+  },
+  {
+    "id": "KB-15",
+    "title": "Membangun Dukungan Sosial & Berkomunikasi Saat Tertekan",
+    "target_emotions": ["sadness", "positive", "general"],
+    "topics": ["hubungan", "keluarga", "pekerjaan"],
+    "keywords": "kesepian, sendiri, tidak ada teman, butuh cerita, dukungan sosial, keluarga, sahabat, terisolasi, curhat, pacar, pasangan, cuek, dianggurin, ngabarin, balas chat, komunikasi, hubungan, lelah emosional",
+    "summary": "Cara menjangkau orang terdekat secara aman dan realistis ketika merasa kesepian atau membutuhkan dukungan emosional.",
+    "steps": [
+      "Pilih satu orang yang kamu rasa paling aman dan dapat dipercaya (teman dekat, anggota keluarga, atau mentor).",
+      "Mulai dengan pesan singkat dan jujur, misalnya: 'Hai, belakangan aku lagi agak berat, boleh cerita sebentar atau sekadar ngobrol?'",
+      "Sampaikan jenis dukungan yang kamu butuhkan saat itu—apakah hanya ingin didengarkan tanpa dihakimi atau ingin meminta saran.",
+      "Jika belum siap bercerita mendalam, sekadar berada di ruang yang sama dengan orang lain atau mengikuti kegiatan komunitas ringan juga dapat membantu mengurangi rasa terisolasi."
+    ],
+    "source": "Kemenkes RI & Edukasi Kesehatan Jiwa Masyarakat"
+  }
+]

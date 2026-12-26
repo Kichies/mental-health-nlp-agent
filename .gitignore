@@ -1,0 +1,19 @@
+# Python virtual environments & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Tooling & temporary artifacts
+.github/modernize/
+.DS_Store
+Thumbs.db
+
+# Large model weights (>100 MB GitHub limit)
+models/**/*.safetensors
+models/**/*.bin
+models/**/*.pt

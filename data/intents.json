@@ -1,0 +1,232 @@
+{
+  "intents": {
+    "greeting": {
+      "patterns": [
+        "halo",
+        "hai",
+        "hi",
+        "hello",
+        "selamat pagi",
+        "selamat siang",
+        "selamat sore",
+        "selamat malam",
+        "assalamualaikum",
+        "permisi",
+        "p",
+        "pagi",
+        "siang",
+        "sore",
+        "malam"
+      ],
+      "responses": [
+        "Halo! Gimana kabarmu hari ini? Kalau lagi ada yang bikin pikiran penuh, cerita santai aja di sini, aku siap dengerin.",
+        "Hai, senang kamu mampir. Lagi ada cerita apa hari ini? Pelan-pelan aja, nggak usah buru-buru.",
+        "Halo! Apa yang lagi kamu rasain belakangan ini? Ceritain aja seadanya, aku di sini buat nemenin ngobrol."
+      ]
+    },
+    "advice_request": {
+      "patterns": [
+        "kasih saran",
+        "minta saran",
+        "ada saran",
+        "saran dong",
+        "sarannya apa",
+        "aku harus gimana",
+        "saya harus gimana",
+        "harus gimana",
+        "aku harus apa",
+        "harus ngapain",
+        "mesti gimana",
+        "enaknya gimana",
+        "menurutmu gimana",
+        "boleh",
+        "boleh dong",
+        "iya mau",
+        "mau dong",
+        "ada tips",
+        "kasih tips",
+        "coba kasih tips",
+        "minta tips",
+        "tipsnya apa",
+        "solusinya apa",
+        "ada solusi",
+        "kasih solusi",
+        "bantu aku tenang",
+        "bantu saya tenang",
+        "cara tenang",
+        "biar tenang",
+        "cara ngatasinnya",
+        "cara mengatasinya",
+        "cara ngatasin",
+        "gimana cara ngatasin",
+        "gimana caranya",
+        "gimana caranya biar",
+        "langkah apa yang bisa",
+        "apa yang harus aku lakukan",
+        "apa yang harus saya lakukan",
+        "rekomendasi dong",
+        "butuh saran"
+      ],
+      "responses": [
+        "Makasih ya sudah minta pendapatku. Dari cerita kamu tadi, ini satu cara paling ringan yang bisa kamu coba dulu:",
+        "Boleh banget, pelan-pelan ya kita coba dari satu langkah kecil ini dulu:",
+        "Kalau boleh usul, ini satu panduan singkat yang menurutku paling pas sama situasimu sekarang:"
+      ]
+    },
+    "help": {
+      "patterns": [
+        "bantuan",
+        "help",
+        "cara pakai",
+        "bagaimana cara menggunakan",
+        "panduan",
+        "menu",
+        "fitur",
+        "kamu bisa apa",
+        "apa yang bisa kamu lakukan",
+        "tolong jelaskan"
+      ],
+      "responses": [
+        "Aku teman ngobrol & asisten intake awal berbasis Pure NLP (IndoBERT + TF-IDF RAG, tanpa LLM). Kamu bisa curhat santai aja seperti ke teman—aku bakal dengerin dulu tanpa menggurui.\n\nKalau kamu butuh tips atau langkah praktis, tinggal bilang aja (misalnya *\"ada saran?\"* atau *\"aku harus gimana?\"*). Di balik layar, aku juga rapiin catatan emosi & topik buat kamu unduh lewat panel kiri atau dengan mengetik **ringkasan**."
+      ]
+    },
+    "reset": {
+      "patterns": [
+        "reset",
+        "mulai ulang",
+        "ulang sesi",
+        "sesi baru",
+        "hapus percakapan",
+        "clear",
+        "restart",
+        "mulai dari awal"
+      ],
+      "responses": [
+        "Oke, sesi kita sudah aku mulai ulang dari awal ya. Lagi ada hal apa yang pengen kamu ceritain hari ini?",
+        "Siap, catatan sesi sebelumnya sudah dibersihkan. Kalau mau mulai cerita baru, aku siap dengerin."
+      ]
+    },
+    "thanks": {
+      "patterns": [
+        "terima kasih",
+        "makasih",
+        "thanks",
+        "thank you",
+        "thx",
+        "makasi",
+        "terimakasih",
+        "sangat membantu",
+        "membantu sekali"
+      ],
+      "responses": [
+        "Sama-sama ya! Pelan-pelan aja jalani harinya. Kalau masih ada yang mengganjal, cerita lagi aja di sini.",
+        "Dengan senang hati! Aku senang bisa nemenin kamu ngobrol hari ini. Jangan lupa istirahat juga ya.",
+        "Sama-sama! Kalau sewaktu-waktu butuh tempat cerita atau mau minta saran ringan lagi, aku selalu di sini."
+      ]
+    },
+    "goodbye": {
+      "patterns": [
+        "dadah",
+        "bye",
+        "sampai jumpa",
+        "selamat tinggal",
+        "udah dulu",
+        "cukup sekian",
+        "pamit",
+        "selesai",
+        "keluar"
+      ],
+      "responses": [
+        "Makasih ya sudah mau berbagi hari ini. Semoga setelah ini hatimu bisa sedikit lebih lega. Jaga diri baik-baik ya!",
+        "Sampai jumpa lagi! Jangan lupa istirahat yang cukup dan perlakukan dirimu dengan lembut hari ini."
+      ]
+    },
+    "summary_request": {
+      "patterns": [
+        "ringkasan",
+        "summary",
+        "lihat ringkasan",
+        "buat ringkasan",
+        "hasil skrining",
+        "laporan intake",
+        "rekap",
+        "ringkasan intake"
+      ],
+      "responses": [
+        "Ini dia ringkasan catatan intake dari obrolan kita sejauh ini ya:"
+      ]
+    }
+  },
+  "emotion_templates": {
+    "fear": {
+      "clinical_category": "Indikasi Kecemasan (Fear / Anxiety)",
+      "validations": [
+        "Kedengarannya pikiranmu lagi penuh banget sama rasa cemas ya, pasti nggak nyaman rasanya pas kepala terus gelisah kayak gitu.",
+        "Wajar banget kamu ngerasa tegang saat lagi banyak hal yang dikhawatirin. Nggak enak banget memang kalau badan sama pikiran susah diajak tenang.",
+        "Makasih ya sudah cerita jujur. Rasa cemas yang muter-muter di kepala itu beneran bisa bikin energi cepat habis."
+      ],
+      "open_questions": [
+        "Kalau boleh cerita, hal apa yang paling bikin kamu kepikiran atau takut banget dari situasi ini?",
+        "Sudah cukup lama ya kamu ngerasa gelisah kayak gini sendirian?",
+        "Biasanya rasa cemasnya paling kerasa berat pas lagi ngapain atau di momen seperti apa?",
+        "Sekarang ini kamu lagi pengen cerita terus aja dulu biar lega, atau mau aku bantu kasih satu cara ringan buat nenangin diri?"
+      ]
+    },
+    "sadness": {
+      "clinical_category": "Indikasi Suasana Hati Rendah (Sadness / Depressive)",
+      "validations": [
+        "Peluk jauh buat kamu. Rasanya pasti berat dan capek banget ya pas hati lagi turun kayak gini.",
+        "Wajar banget kamu ngerasa lelah secara emosional. Merasa sedih atau hampa kayak gini bukan berarti kamu lemah, kok.",
+        "Aku ikut ngerasain beratnya cerita kamu barusan. Pasti nggak gampang ya harus ngelewatin hari dengan perasaan seberat itu."
+      ],
+      "open_questions": [
+        "Kalau boleh cerita, hal apa yang paling bikin kamu nyesek dari situasinya?",
+        "Sudah cukup lama ya kamu mendam perasaan berat ini sendiri?",
+        "Di hari-hari kayak gini, ada hal yang paling kerasa keganggu nggak, misalnya tidur atau semangat aktivitas?",
+        "Kamu lagi pengen didengerin dulu aja, atau mau aku pilihin satu langkah kecil yang lembut buat bantu nemenin harimu?"
+      ]
+    },
+    "anger": {
+      "clinical_category": "Indikasi Iritabilitas / Emosi Marah (Anger / Irritability)",
+      "validations": [
+        "Pantes aja kamu kesel banget, situasi kayak gitu emang gampang banget bikin emosi naik.",
+        "Wajar banget kamu ngerasa jengkel dan frustrasi. Capek juga ya kalau harus nahan kesal yang udah numpuk.",
+        "Aku paham kenapa kamu sampai semarah itu. Rasanya nggak adil dan bikin dada sesak ya kalau terus dipendam."
+      ],
+      "open_questions": [
+        "Bagian mana sih dari kejadiannya yang paling bikin kamu ngerasa nggak dihargai atau paling bikin kesal?",
+        "Kejadian atau rasa kesal kayak gini sudah sering berulang ya belakangan ini?",
+        "Biasanya kalau lagi sekesal ini, apa yang paling bikin kamu susah buat meredakan emosinya?",
+        "Mau lanjut ngeluarin unek-unek dulu di sini, atau mau aku kasih satu tips singkat buat bantu nurunin tegangnya?"
+      ]
+    },
+    "positive": {
+      "clinical_category": "Kondisi Positif / Stabil (Positive / Stable)",
+      "validations": [
+        "Ikut senang banget dengernya! Adem banget baca ceritamu hari ini.",
+        "Wah, keren banget dan layak dirayain nih! Senang rasanya tahu suasana hatimu lagi oke dan cukup tenang.",
+        "Alhamdulillah, lega banget dengar kabar baik darimu hari ini!"
+      ],
+      "open_questions": [
+        "Cerita dong, momen atau hal kecil apa yang paling bikin kamu ngerasa lega hari ini?",
+        "Enak banget ya lagi di fase tenang gini—apa nih yang biasanya paling bantu jaga mood kamu tetap adem?",
+        "Ada rencana ringan apa buat nikmatin suasana hati yang lagi bagus hari ini?",
+        "Kalau kamu mau tips singkat buat jaga kestabilan mood ini tetap awet, bilang aja ya!"
+      ]
+    },
+    "uncertain": {
+      "clinical_category": "Netral / Perlu Klarifikasi",
+      "validations": [
+        "Aku dengerin kok, makasih ya sudah mau cerita di sini.",
+        "Pelan-pelan aja ceritanya ya, aku di sini buat nemenin kamu ngobrol.",
+        "Makasih sudah berbagi. Kedengarannya ada sesuatu yang lagi cukup menyita pikiranmu ya."
+      ],
+      "open_questions": [
+        "Kalau boleh tahu, hal apa yang paling bikin pikiranmu kepikiran atau nggak nyaman belakangan ini?",
+        "Perasaan apa sih yang paling dominan kamu rasain sekarang—lebih ke capek, cemas, kesal, atau campur aduk?",
+        "Sudah cukup lama ya hal ini bikin kamu kepikiran?",
+        "Ceritain aja bagian mana pun yang paling pengen kamu keluarin sekarang, nggak harus rapi kok."
+      ]
+    }
+  }
+}
